@@ -1,0 +1,59 @@
+.not-found-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.not-found-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  /* flex-grow: 1; */
+  height: 100%;
+  /* min-width: 0; */
+  max-width: 100%;
+}
+
+.not-found-content button {
+  max-width: 100px;
+}
+
+.home-page-button {
+  padding: 8px;
+  background-color: rgb(101, 199, 234);
+  margin-top: 40px;
+  border-radius: 6px;
+  max-width: 100px;
+}
+
+.home-page-button button {
+  background-color: rgb(101, 199, 234);
+  border: none;
+}
+
+.not-found-elements {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.not-found-image {
+  height: 300px;
+  width: 300px;
+  /* max-width: 100%; */
+  object-fit: contain;
+}
+
+.not-found-heading {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+@media screen and (min-width: 577px) {
+  .not-found-page {
+    flex-direction: row;
+  }
+}

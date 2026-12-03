@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.bg-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #121212;
+  padding: 20px;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #181818;
+  padding: 40px 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 400px;
+}
+
+.website-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.website-logo img {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+
+.website-logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-container > div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.input-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #b3b3b3;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.input-element {
+  background-color: #242424;
+  border: 1px solid #333333;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 15px;
+  padding: 12px 16px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+  width: 100%;
+}
+
+.input-element:focus {
+  border-color: #1db954;
+  background-color: #2a2a2a;
+}
+
+.form-container button[type='submit'] {
+  background-color: #1db954;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition:
+    background-color 0.2s ease,
+    transform 0.1s ease;
+  width: 100%;
+  outline: none;
+}
+
+.form-container button[type='submit']:hover {
+  background-color: #1ed760;
+}
+
+.form-container button[type='submit']:active {
+  transform: scale(0.98);
+}
+
+.error {
+  font-size: 13px;
+  color: #e91429;
+  margin-top: 14px;
+  text-align: center;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 480px) {
+  .login-container {
+    padding: 24px 20px;
+    box-shadow: none;
+    background-color: transparent;
+  }
+
+  .container {
+    padding: 16px;
+    background-color: #121212;
+  }
+}

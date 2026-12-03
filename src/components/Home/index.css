@@ -1,0 +1,231 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+}
+
+.home-content-container {
+  min-height: 100vh;
+  width: 95%;
+  flex: 1;
+  padding: 20px;
+  background-color: #181818;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+/* --- Carousel Sections --- */
+.carousel-section {
+  margin-bottom: 30px;
+}
+
+.carousel-section h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.carousel-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.align-horizontally {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  list-style-type: none;
+  padding: 10px 0;
+  margin: 0;
+  width: 100%;
+
+  /* Hide horizontal scrollbar */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.align-horizontally::-webkit-scrollbar {
+  display: none;
+}
+
+.align-horizontally li {
+  flex: 0 0 auto;
+  width: 140px;
+  cursor: pointer;
+  /* Removed height constraint so text can display below the image */
+}
+
+.link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+.align-horizontally img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.align-horizontally p {
+  font-size: 13px;
+  color: #b3b3b3;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+}
+
+.align-horizontally p:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.carousel-button {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  padding: 10px 12px;
+  cursor: pointer;
+  z-index: 2;
+  border-radius: 50%;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-button:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.carousel-button.prev {
+  left: -10px;
+}
+
+.carousel-button.next {
+  right: -10px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: #121212;
+}
+
+.home-failure-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  background-color: black;
+  color: #ffffff;
+  padding: 30px;
+  margin-bottom: 30px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.home-failure-view-container img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.home-failure-view-container p {
+  font-size: 15px;
+  margin-bottom: 15px;
+  color: #b3b3b3;
+}
+
+.home-failure-view-container button {
+  background-color: #ffffff;
+  color: black;
+  border: none;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.home-failure-view-container button:hover {
+  background-color: #1ed760;
+}
+
+@media screen and (min-width: 577px) {
+  .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    width: 100vw;
+    height: 100vh;
+    background-color: #181818;
+    color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden;
+    margin: 0;
+  }
+
+  .nav-header {
+    width: 15vw;
+    height: 90vh;
+  }
+
+  .home-content-container {
+    padding: 30px;
+    overflow-y: auto;
+  }
+
+  .carousel-section {
+    margin-bottom: 35px;
+  }
+
+  .carousel-section h1 {
+    font-size: 22px;
+  }
+
+  .align-horizontally li {
+    width: 160px;
+    margin-right: 8px;
+  }
+
+  .align-horizontally img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .align-horizontally p {
+    font-size: 18px;
+  }
+
+  .carousel-button {
+    font-size: 18px;
+    padding: 10px 14px;
+  }
+}

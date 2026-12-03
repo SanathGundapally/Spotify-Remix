@@ -1,0 +1,27 @@
+.new-releases-columns {
+  display: none;
+}
+
+.new-releases-rows {
+  display: none;
+}
+
+@media screen and (min-width: 577px) {
+  .new-releases-rows {
+    display: grid;
+    grid-template-columns: 50px 2fr 2fr 1fr;
+    align-items: center;
+    font-size: 14px;
+    color: #ffffff;
+  }
+
+  .new-releases-columns {
+    display: grid;
+    grid-template-columns: 50px 2fr 2fr 1fr;
+    color: #b3b3b3;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 16px;
+    margin-bottom: 10px;
+  }
+}
